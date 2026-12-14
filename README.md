@@ -97,3 +97,7 @@ Re-run `./install.sh` to deploy a change. It deletes the old app before copying 
 - If a burst starts somewhere with no normal window under the pointer (the desktop), moving onto a window drops the rest of the burst.
 - Only normal (layer 0) windows are considered, so floating panels and menus count as "no window".
 - Without the tool, the native alternatives are: press the button under the wheel to switch to ratchet mode, or turn SmartShift off / raise its sensitivity in Logi Options+ (and turn Options+ "Smooth scrolling" off, which adds its own momentum).
+
+## License
+
+[MIT](LICENSE)
